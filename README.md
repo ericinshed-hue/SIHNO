@@ -4,9 +4,6 @@ Source code, data, and pretrained weights for the paper **Symmetry-Imbued Hamilt
 
 SIHNO predicts the von Mises stress field of a porous metamaterial slice. A rotation-steerable lattice projector (RSLP) encodes in-plane geometric symmetry, and a Hamiltonian-fueled propagator (HFP) couples that representation with an energy-structured latent state. A slice-aware convolutional decoder then reconstructs the stress image.
 
-Xinyu Lu, Kang Wang, Guodong Yi, Shuyou Zhang, and Jianrong Tan.  
-State Key Laboratory of Fluid Power and Mechatronic Systems, Zhejiang University.
-
 ## Layout
 
 ```
@@ -15,7 +12,7 @@ models/                      RSLP, HFP, decoder attention, and baseline networks
 evaluation/                  dataset split and metrics
 Metamaterial/Train_04_SlotPiHam.py
 Metamaterial/Train_ablation.py
-Metamaterial/result_04_SlotPiHam.ipynb
+Metamaterial/result_04_SlotPiHam.ipynb The figures and datasheets of SIHNO
 Metamaterial/Models/         released SIHNO checkpoint and training curves
 Metamaterial/Models/Comp/    baseline checkpoints used in the paper
 Metamaterial/Models/Ablation/  full model, without RSLP, without HFP
