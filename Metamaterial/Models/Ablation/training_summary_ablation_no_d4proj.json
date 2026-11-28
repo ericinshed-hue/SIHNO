@@ -1,0 +1,17 @@
+{
+  "name": "no_d4proj",
+  "num_parameters": 1254369,
+  "elapsed_time": 272.3652894496918,
+  "ablation_flags": {
+    "use_d4_proj": false,
+    "use_hamiltonian": true,
+    "use_conv_attention": true,
+    "use_layer_embed": true
+  },
+  "d4_augment": true,
+  "freeze_ham_epochs": 50,
+  "final_train_loss": 0.040738802403211594,
+  "final_val_loss": 0.04997535360356172,
+  "best_val_loss": 0.04937080728511015,
+  "model_path": "Metamaterial/Models/Ablation/MM_04_ablation_no_d4proj.tar"
+}

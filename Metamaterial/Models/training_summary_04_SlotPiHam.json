@@ -1,0 +1,18 @@
+{
+  "num_parameters": 1253137,
+  "elapsed_time": 316.66429924964905,
+  "hparams": {
+    "batch_size": 16,
+    "num_epochs": 200,
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "train_ratio": 0.6,
+    "freeze_ham_epochs": 50,
+    "augmentation": "D4 (rot+flip)"
+  },
+  "final_train_loss": 0.03985691349953413,
+  "final_val_loss": 0.05407186970114708,
+  "best_val_loss": 0.054014481604099274,
+  "model_path": "Metamaterial/Models/MM_04_SlotPiHam.tar",
+  "loss_log_path": "Metamaterial/Models/training_loss_04_SlotPiHam.json"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "full_v2",
+  "num_parameters": 1253137,
+  "elapsed_time": 262.1266028881073,
+  "ablation_flags": {
+    "use_d4_proj": true,
+    "use_hamiltonian": true,
+    "use_conv_attention": true,
+    "use_layer_embed": true
+  },
+  "d4_augment": true,
+  "freeze_ham_epochs": 50,
+  "final_train_loss": 0.040249697864055634,
+  "final_val_loss": 0.05370781819025675,
+  "best_val_loss": 0.05370781819025675,
+  "model_path": "Metamaterial/Models/Ablation/MM_04_ablation_full_v2.tar"
+}

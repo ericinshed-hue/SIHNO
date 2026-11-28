@@ -1,0 +1,17 @@
+{
+  "name": "no_ham",
+  "num_parameters": 1107280,
+  "elapsed_time": 259.00196170806885,
+  "ablation_flags": {
+    "use_d4_proj": true,
+    "use_hamiltonian": false,
+    "use_conv_attention": true,
+    "use_layer_embed": true
+  },
+  "d4_augment": true,
+  "freeze_ham_epochs": 50,
+  "final_train_loss": 0.044785359874367714,
+  "final_val_loss": 0.0563487783074379,
+  "best_val_loss": 0.05634115512172381,
+  "model_path": "Metamaterial/Models/Ablation/MM_04_ablation_no_ham.tar"
+}
